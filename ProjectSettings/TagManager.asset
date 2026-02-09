@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Layer 1
+  - Layer 2
+  - Layer 3
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Fondo
+    uniqueID: 2425651459
+    locked: 0
+  - name: Caminos
+    uniqueID: 4250941897
+    locked: 0
+  - name: Casas
+    uniqueID: 4189426099
+    locked: 0
+  - name: Objetos
+    uniqueID: 604564405
+    locked: 0
+  - name: Player
+    uniqueID: 3315037155
+    locked: 0
+  - name: NPCs
+    uniqueID: 3373031621
+    locked: 0
+  m_RenderingLayers:
+  - Default
